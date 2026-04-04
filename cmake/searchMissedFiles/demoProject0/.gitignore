@@ -1,0 +1,65 @@
+# ========================================
+#  Build Artifacts and Directories
+# ========================================
+# These are generated during the build process.
+build*/
+cmake-build-*/
+.idea/
+ignoredFolder/
+
+out/
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+# ========================================
+#  CMake Generated Files
+# ========================================
+# These files and directories are created by CMake.
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+Testing/
+_deps/
+compile_commands.json
+install_manifest.txt
+
+# ========================================
+#  Qt Creator IDE Specific Files
+# ========================================
+# These store your personal IDE settings, window layouts, etc.
+CMakeLists.txt.user*
+*.creator.user*
+*.autosave
+*.qmlproject.user*
+*.qmlc
+*.jsc
+object_script.*.Release
+object_script.*.Debug
+*_qmlcache.qrc
+
+# ========================================
+#  CMake User Presets
+# ========================================
+# This file is for local user configuration and should not be shared.
+CMakeUserPresets.json
+
+# ========================================
+#  System and Editor Files
+# ========================================
+# These are operating system or text editor specific files.
+.DS_Store
+Thumbs.db
+*~
+*.swp
+tags
