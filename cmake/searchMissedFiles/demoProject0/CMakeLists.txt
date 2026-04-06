@@ -1,3 +1,4 @@
+cmake_minimum_required(VERSION 3.10)
 # !!! DISCLAIMER
 # this project has been taken from https://github.com/ttroy50/cmake-examples
 # just for demo purposes explaining how to search the file in the folder that missed to
@@ -6,7 +7,6 @@
 # Set the minimum version of CMake that can be used
 # To find the cmake version run
 # $ cmake --version
-cmake_minimum_required(VERSION 3.5)
 
 # Set the project name
 project (hello_headers)
